@@ -42,10 +42,16 @@ This structure allows users in various groups to be associated with specific app
 To create or manage Applicants, you can use one of the following methods:
 
 1. **Direct Link**:  
-   Click on the following link to access the Applicant Management page directly: <a href="http://{{your_instance}}:{your_port}/cmdbuild/ui/#classes/T_RICHIEDENTE/cards" target="_blank">Applicant Management</a>
+   You can access the Applicant Management page directly by using the following link:  
+   `<http://your_instance:your_port/cmdbuild/ui/#classes/T_RICHIEDENTE/cards>`
+
+   - Replace `your_instance` with your actual instance URL or IP address (e.g., `cohesive.izs.it`).
+   - Replace `your_port` with the correct port number (if applicable).
+
+   Once updated, the URL will take you directly to the **Applicant Management** page where you can create, edit, or manage applicants.
 
 2. **Navigation Menu**:  
-   Alternatively, you can navigate to the Applicants section by following this path in the left-hand menu:  
+   Alternatively, you can navigate to the Applicants section using the following path in the left-hand menu:  
    **All items** → **Classes** → **Applicants**
 
 Both methods will take you to the page where you can create, view, and manage applicants.
