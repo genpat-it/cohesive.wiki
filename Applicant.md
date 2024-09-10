@@ -1,3 +1,4 @@
+
 The **Applicant** refers to the entity requesting analyses. Typically, this is the organization to which the users belong.
 
 It is important to create at least one Applicant and associate users with it to ensure proper management of requests and analyses.
