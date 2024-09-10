@@ -1,6 +1,4 @@
-# Administration Panel
-
-### Login Instructions
+# Login Instructions
 
 To access the platform, you can log in using the default admin credentials:
 
@@ -9,7 +7,7 @@ To access the platform, you can log in using the default admin credentials:
 
 If you have updated your admin credentials, please use your current login details.
 
-### Accessing the Administration Panel
+# Accessing the Administration Panel
 
 Once logged in, you can access the **Administration** panel in two ways:
 
