@@ -11,7 +11,7 @@ The **Applicant** refers to the entity requesting analyses. Typically, this is t
    - Each user, when placed into a group, can be associated with one or more applicants. This association ensures that users have access to the applicants they are responsible for or belong to.
    - Similarly, when a group is associated with specific species, users in that group will have access to analyses or processes tied to those species.
 
-# Diagram
+# Example of Applicant and Group Structure
 
 Below is a simplified representation of how this structure would look:
 
@@ -58,8 +58,9 @@ Both methods will take you to the page where you can create, view, and manage ap
 
 ## Steps to Reproduce the Example
 
-1. Click the **Add Card** button in the top left to create a new applicant.
-   
+1. **Click the Add Card Button**:
+   - In the top left of the **Applicant Management** page, click the **Add Card** button to create a new applicant.
+
 2. **Create the Parent Applicant (Global Research Organization)**:
    - In the **Code** field, enter a unique identifier for the applicant, such as `GLOBAL_RESEARCH_ORG`.
    - In the **Description** field, enter the name of the applicant, like `Global Research Organization`.
