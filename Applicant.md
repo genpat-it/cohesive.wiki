@@ -42,8 +42,7 @@ This structure allows users in various groups to be associated with specific app
 To create or manage Applicants, you can use one of the following methods:
 
 1. **Direct Link**:  
-   Click on the following link to access the Applicant Management page directly:  
-   [Applicant Management](http://{{your_instance}}:{your_port}/cmdbuild/ui/#classes/T_RICHIEDENTE/cards)
+   Click on the following link to access the Applicant Management page directly: <a href="http://{{your_instance}}:{your_port}/cmdbuild/ui/#classes/T_RICHIEDENTE/cards" target="_blank">Applicant Management</a>
 
 2. **Navigation Menu**:  
    Alternatively, you can navigate to the Applicants section by following this path in the left-hand menu:  
