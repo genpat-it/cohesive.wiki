@@ -13,39 +13,46 @@ To create or manage Applicants, go to the following link:
 
 2. **Users and Groups**:
    - Users can be organized into **groups**. Groups represent sets of users who share similar roles or permissions within the system.
+   - Each group can also be associated with one or more **species** (or categories) relevant to the analyses being performed. This allows the system to manage specific processes or data related to those species.
 
 3. **Associating Users and Groups with Applicants**:
    - Each user, when placed into a group, can be associated with one or more applicants. This association ensures that users have access to the applicants they are responsible for or belong to.
+   - Similarly, when a group is associated with specific species, users in that group will have access to analyses or processes tied to those species.
 
 4. **Example Use Case**:
-   - **Parent Applicant**: "Global Organization"
-   - **Child Applicant**: "Department A"
+   - **Parent Applicant**: "Global Research Organization"
+   - **Child Applicant**: "Virus Research Department"
    - **User**: John Doe
-   - **Group**: Analysts
+   - **Group**: Researchers (associated with **Virus** species)
+   
+   - **Child Applicant**: "Bacteria Research Department"
+   - **User**: Jane Smith
+   - **Group**: Analysts (associated with **Bacteria** species)
 
-   In this case, John Doe, who is part of the "Analysts" group, can be associated with **Department A**. This ensures that John Doe has the permissions and responsibilities associated with Department A's analyses.
+   In this case, John Doe, who is part of the "Researchers" group, can be associated with the **Virus Research Department**, and his group is linked to the **Virus** species. Similarly, Jane Smith, who belongs to the "Analysts" group, is associated with the **Bacteria Research Department** and has access to analyses related to **Bacteria** species. This setup ensures that both users have the correct permissions and access to the data and analyses relevant to their field of research.
 
-# Diagram (Text Representation):
+# Diagram:
 
 Below is a simplified representation of how this structure would look:
 
 ```
 Applicant Hierarchy:
-  - Parent Applicant (Global Organization)
-      - Child Applicant (Department A)
-      - Child Applicant (Department B)
+  - Parent Applicant (Global Research Organization)
+      - Child Applicant (Virus Research Department)
+      - Child Applicant (Bacteria Research Department)
 
 Users and Groups:
-  - Group: Analysts
+  - Group: Researchers (associated with species: Virus)
       - User: John Doe
-          - Associated with: Department A (Child Applicant)
-      - User: Jane Smith
-          - Associated with: Department B (Child Applicant)
+          - Associated with: Virus Research Department (Child Applicant)
           
-  - Group: Managers
+  - Group: Analysts (associated with species: Bacteria)
+      - User: Jane Smith
+          - Associated with: Bacteria Research Department (Child Applicant)
+          
+  - Group: Managers (associated with species: Virus, Bacteria)
       - User: Alice Johnson
-          - Associated with: Global Organization (Parent Applicant)
+          - Associated with: Global Research Organization (Parent Applicant)
 ```
 
-This structure allows users in various groups to be associated with specific applicants, ensuring that the correct roles and access rights are maintained for each applicant in the hierarchy.
-
+This structure allows users in various groups to be associated with specific applicants and species, ensuring that the correct roles, access rights, and species-specific data are maintained for each applicant in the hierarchy.
