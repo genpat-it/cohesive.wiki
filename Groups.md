@@ -61,7 +61,7 @@ By cloning permissions from a base group like **LAB Demo**, you can save time an
 
 # Exercise
 
-Create all the Groups listed in the [Visibility model](./4.-Visibility-Model).
+Create all the Groups listed in the [Visibility model](./Visibility-Model).
 
 For now, you can skip the sections related to species, analysis filters, and associations with applicants. Focus solely on creating the groups and cloning permissions from the **"Lab Demo"** group, which is available in the COHESIVE instance. This will ensure consistency in group setup and permissions management across the system.
 
