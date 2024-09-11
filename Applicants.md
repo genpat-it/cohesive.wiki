@@ -35,4 +35,4 @@ Applicants are crucial in defining the organizational structure in the system. T
 
 # Exercise
 
-Try to reproduce the example provided above by creating the applicants and associating them with the relevant sources. For more details, refer to the [Visibility model](./4.-Visibility-Model).
+Try to reproduce the example provided above by creating the applicants and associating them with the relevant sources. For more details, refer to the [Visibility model](./Visibility-Model).
