@@ -1,5 +1,4 @@
-**`Administration`**  
-This task should be performed in the **Administration** panel.
+**`Administration`** This task should be performed in the **Administration** panel.
 
 In this section, you will learn how to access the **Users** page, add a new user, and associate them with the appropriate groups.
 
