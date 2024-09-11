@@ -31,9 +31,6 @@ You can access the **Administration** panel in two ways:
    Click on the following link to access the Administration section directly:  
    `<http://your_hostname:your_port/cmdbuild/ui/#administration/home>`
 
-   - Replace `your_hostname` with the URL or IP address of your instance (e.g., `cohesive.izs.it`).
-   - Replace `your_port` with the port number, if applicable.
-
 2. **Using the Dropdown Menu**:
    - Click on your username or the profile icon in the top-right corner of the interface.
    - From the dropdown menu, select **Administration** to enter the administration panel.
