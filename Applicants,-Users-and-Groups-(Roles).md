@@ -29,7 +29,7 @@ To add a new relationship between a `User` and an `Applicant`, follow these step
    - **User**: Select the user you want to associate with an applicant.
    - **First Applicant**: Choose the applicant (organization) that requests samples. This applicant will be able to see the samples uploaded by the user.
    - **Second Applicant**: Select the applicant (organization) the user belongs to. The user can upload samples through this organization.
-   - **Role**: (Optional) Assign a role to the user, which determines their access level within that applicant (e.g., manager, analyst).
+   - **Role**: Assign a role to the user, which determines their access level within that applicant (e.g., manager, analyst).
 
 3. **Save the Relationship**:
    - After completing the fields, click **Save** or **Save and Close** to confirm the new relationship.
