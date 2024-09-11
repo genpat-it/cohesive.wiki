@@ -49,3 +49,6 @@ To add a new user, follow these steps:
 5. **Save the User**:
    - Once all required fields are filled out, click **Save** or **Save and add** to save the user and continue adding more users.
 
+# Exercise
+
+Try to reproduce the example described in the [Visibility model](./Visibility-Model) creating the `Users`, but skip the step of associating them with `Groups`.
