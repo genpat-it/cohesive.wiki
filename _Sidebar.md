@@ -5,3 +5,5 @@
 - [Visibility Model](Visibility-Model)
 - [Sources](Sources)
 - [Applicants](Applicants)
+- [Groups](Groups)
+- [Roles](Roles)
