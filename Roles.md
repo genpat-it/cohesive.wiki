@@ -56,4 +56,4 @@ By following these steps, you can ensure that each group has the correct level o
 
 # Exercise
 
-Try to insert all the Roles described in the [Visibility model](./4.-Visibility-Model).
+Try to insert all the Roles described in the [Visibility model](./Visibility-Model).
