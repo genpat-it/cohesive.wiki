@@ -10,9 +10,6 @@ You can access the **Users** section by using one of the following methods:
    You can access the **Users Management** page directly by using the following link:  
    `<http://your_instance:your_port/cmdbuild/ui/#administration/users>`
 
-   - Replace `your_instance` with your actual instance URL or IP address (e.g., `cohesive.izs.it`).
-   - Replace `your_port` with the correct port number (if applicable).
-
    This will take you directly to the **Users** page, where you can create and manage system users.
 
 2. **Navigation Menu**:  
