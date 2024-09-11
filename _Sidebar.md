@@ -2,3 +2,4 @@
 - [Introduction](Introduction)
 - [Administration and Data Management](Administration-and-Data-Management)
 - [Key Concepts](Key-Concepts)
+- [Visibility Model](Visibility-Model)
