@@ -10,9 +10,6 @@ You can access the **Analysis Types** section in the following ways:
    You can navigate directly to the **Analysis Types** management page by using the following link:  
    `<http://your_instance:your_port/cmdbuild/ui/#classes/T_ESAME_ACCERTAMENTO/cards>`
 
-   - Replace `your_instance` with your actual instance URL or IP address.
-   - Replace `your_port` with the correct port number (if applicable).
-
 2. **Navigation Menu**:  
    You can also access the **Analysis Types** section via the main menu:  
    **Data Management** → **Others** → **List of Analysis Types**
