@@ -47,4 +47,5 @@ To modify a relationship, right-click on the row of the existing relationship an
 Replicate the scenario described in the [Visibility Model](./Visibility-Model) by associating `Users` with their respective `Applicants` and assigning the appropriate roles.
 
 > **Tip 1**: For each user, the **First Applicant** should be the `One Health` organization (the organization making the requests), and the **Second Applicant** should be the specific organization or department the user belongs to.
+
 > **Tip 2**: If an applicant has multiple sources, repeat the association process for the same user and role, ensuring that each source is linked to the correct user and applicant combination.
