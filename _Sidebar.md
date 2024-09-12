@@ -14,4 +14,5 @@
    - [Relations between Applicants](Relations-between-Applicants)
    - [Menu](Menu)
 - [Analyses Management](Analyses-Managament)
+   - [Hierarchy and Naming Convention](Hierarchy and Naming Convention)
    - [Analysis Types](Analysis-Types)
