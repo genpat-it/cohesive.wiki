@@ -1,7 +1,7 @@
 - [Home](Home)
 - [Introduction](Introduction)
 - [Administration and Data Management](Administration-and-Data-Management)
-- [Organization Configuration](Organization)
+- [Organizational Setup](Organizational-Setup)
    - [Key Concepts](Key-Concepts)
    - [Visibility Model](Visibility-Model)
    - [Sources](Sources)
