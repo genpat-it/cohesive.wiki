@@ -35,4 +35,8 @@ Applicants are crucial in defining the organizational structure in the system. T
 
 # Exercise
 
-Try to reproduce the example provided above by creating the applicants and associating them with the relevant sources. For more details, refer to the [Visibility model](./Visibility-Model).
+Try to reproduce the example provided above by creating the applicants and associating them with the relevant sources. For more details, refer to the [Visibility Model](./Visibility-Model).
+
+> **Tip**: If an applicant has multiple sources, you need to add the same applicant multiple times—once for each source. It is recommended to give the applicant a distinct name for each source by adding a suffix. For example:  
+> - `PUBLIC_HEALTH_G1` (for the `G1` source)  
+> - `PUBLIC_HEALTH_WS` (for the web service source)
