@@ -1,9 +1,8 @@
-# Relations between Applicants
-
-**`Data Management`**  
-This task should be performed in the **Data Management** section.
+**`Data Management`** This task should be performed in the **Data Management** section.
 
 In this section, you will learn how to create and manage relationships between different applicants. These relationships are crucial in representing the hierarchical or functional connections between organizations, departments, or subdivisions.
+
+Additionally, relationships between applicants allow for **data visibility** between applicants, particularly those with the **G1 source**. This enables applicants with the **G1 source** to share visibility with other applicants—whether they are part of the same hierarchy or not—or even with applicants that have a different source. This visibility sharing is critical when data must be accessible across different departments or organizations, regardless of their source or hierarchical structure.
 
 ## Accessing the Relations between Applicants Section
 
@@ -30,29 +29,13 @@ To create a new relation between applicants, follow these steps:
    You will be presented with the following fields:
    
    - **Code**: Enter a unique identifier for the relationship (optional).
-   - **Applicant**: Select the **parent applicant** (the main organization or department).
+   - **Applicant**: Select the **parent applicant** (the main organization or department).  
+     **Note**: The dropdown menu will only display applicants that have the **G1 source** assigned to them. This is why having the **G1 source** for at least one applicant is crucial in the system.
    - **Applicant**: Select the **child applicant** (the organization or department that is functionally or hierarchically connected to the parent).
-   - **Relation Type**: Choose the type of relationship between the applicants (e.g., hierarchical, functional, etc.).
-
-   ![Creating a new relation between applicants](./images/add-card-relation-applicant.png)
+   - **Relation Type**: Choose the option **"RELAZIONE FRA RICHIEDENTI PER DEFINIRE IL PROFILO UTENTE"** (this should be translated into English in the future).
 
 3. **Save the Relationship**:  
    After filling in all required fields, click **Save** or **Save and close** to save the relationship.
-
-## Example
-
-Let’s walk through an example of creating a relation between two applicants:
-
-1. **Parent Applicant**:  
-   - Select **Global Research Organization** as the parent applicant.
-
-2. **Child Applicant**:  
-   - Select **Virus Research Department** as the child applicant.
-
-3. **Relation Type**:  
-   - Choose **Departmental** as the relationship type.
-
-Once saved, this will establish a connection between the **Global Research Organization** and the **Virus Research Department**, indicating their departmental relationship within the system.
 
 ## Managing Existing Relationships
 
@@ -60,12 +43,12 @@ On the **Relations between Applicants** page, you will see a list of all existin
 
 - **Edit** an existing relationship by clicking on it and selecting **Modify Card**.
 - **Delete** a relationship by clicking on it and selecting **Delete Card**.
-  
-The relationships between applicants help maintain a structured and organized representation of how different entities within the system are connected, aiding in better data management and access control.
 
----
+The relationships between applicants help maintain a structured and organized representation of how different entities within the system are connected. **This also ensures proper data visibility** for applicants, particularly with **G1 source visibility** extending across applicants, whether they are part of the same hierarchy or have different sources, allowing seamless data management and access control.
 
-## Exercise
+# Exercise
 
-Try to create the relations between applicants as described in the [Organization Hierarchy](./Organization-Hierarchy). Ensure that each applicant is properly linked to its respective parent or department.
+Replicate the scenario described in the [Visibility Model](./Visibility-Model) by creating relationships between the top-level `Applicant` and all its subordinate `Applicants` that have additional sources beyond the source of the parent applicant.
+
+> **Tip**: For example, create a relationship between the `ONE_HEALTH` applicant and the `HUMAN_HEALTH` applicant, as `HUMAN_HEALTH` has an additional source (besides the `G1` source already present in `ONE_HEALTH`). Follow this pattern for other applicants that include more sources than their parent.
 
