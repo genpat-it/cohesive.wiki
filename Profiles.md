@@ -1,7 +1,5 @@
 **`Data Management`** This task should be performed in the **Data Management** section.
 
-# Associating Users with Applicants
-
 This section will guide you on how to associate `Users` with `Applicants` (organizations) in the system. This association defines which `Applicants` the `Users` are responsible for or belong to, and the `Role` they have within that `Applicant`.
 
 ## Accessing the Applicant-User Relationship Section
