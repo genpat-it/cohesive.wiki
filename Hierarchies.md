@@ -1,5 +1,3 @@
-# Hierarchies
-
 In **COHESIVE**, analyses can be organized and grouped hierarchically, creating a **tree structure** that represents the relationships between different analyses. This allows users to define parent-child relationships between various types of analyses, creating a well-structured system that supports complex workflows and logical grouping of tasks.
 
 ## Why Use Hierarchies?
@@ -19,13 +17,13 @@ In COHESIVE, each analysis type can be assigned a **parent** and multiple **chil
 1. **Parent Analysis**:  
    **Whole Genome Sequencing (WGS)**
    - **Child 1**: Preprocessing
-     - **Child 1.1**: 1PP_trimming
-     - **Child 1.2**: 1PP_filtering
+     - **Child 1.1**: Preprocessing_tool_1
+     - **Child 1.2**: Preprocessing_tool_2
    - **Child 2**: Assembly
-     - **Child 2.1**: 2AS_denovo
-     - **Child 2.2**: 2AS_mapping
+     - **Child 2.1**: Assembly_tool_1_ver_1
+     - **Child 2.2**: Assembly_tool_1_ver_2
    - **Child 3**: Typing
-     - **Child 3.1**: 4TY_MLST
+     - **Child 3.1**: Typing_tool_1
 
 In this example, **Whole Genome Sequencing** is the parent analysis, while **Preprocessing**, **Assembly**, and **Typing** are child categories, each containing further specific analyses.
 
