@@ -37,3 +37,20 @@ To create a new analysis type, follow these steps:
 ## Why Analysis Types Are Important
 
 **Analysis Types** are critical to the overall functioning of the system, as they define the workflows and data transformations that need to be applied to different datasets. They help standardize the way data is processed, categorized, and visualized within the system. Assigning specific analysis types ensures that the right tools, pipelines, and resources are allocated for a given sample or study.
+
+# Exercise
+
+Try to create a new analysis type in the system following the instructions provided above.
+
+1. Access the **Analysis Types** section.
+2. Click on **Add card**.
+3. Fill in the following details:
+   - **Code**: `my_analysis`
+   - **Source**: Select any relevant source from the list (e.g., `G1`).
+   - **Description**: Enter a description such as `Custom Analysis for Testing`.
+   - **Notes**: Optionally, add any further details or specifications.
+
+4. Save the new analysis type and confirm that it appears in the **List of Analysis Types**.
+
+This exercise will help you understand how to manage and create new analysis types for workflows within the system.
+
