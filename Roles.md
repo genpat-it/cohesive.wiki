@@ -36,7 +36,7 @@ To create specific role-based limitations for groups, such as limiting their vis
 6. **Applying the Relations**:  
    - Once you have selected the necessary relations, click **Save** to apply the changes. These relations will now control the group’s access and visibility according to the limitations you have set.
 
-## Example: Limiting a Group's Access to Bacterial Pathogens
+## Example 1: Limiting a Group's Access to Bacterial Pathogens
 
 1. Navigate to the group you wish to limit (e.g., **Lab_Bacteria_Group**).
 2. Go to the **Relations** tab.
@@ -44,7 +44,17 @@ To create specific role-based limitations for groups, such as limiting their vis
 4. Select the specific species (in this case, **Bacteria**) from the available options.
 5. Save the configuration to ensure the group can only view data related to bacterial pathogens.
 
-## Example: Hiding Menu Items for a Group
+## Example 2: Hiding Menu Items for a Group
+
+1. Go to the group you wish to configure (e.g., **Basic_Users**).
+2. Open the **Relations** tab.
+3. Right-click on the group row, select **Add Relations**, and choose **see menu items (m_menu_item)**.
+4. Choose the specific menu items you want to hide from this group’s view.
+5. Save your changes to apply the menu item restrictions.
+
+By following these steps, you can ensure that each group has the correct level of access and visibility within the system, based on their assigned role. You can customize the system for each group, providing them access only to relevant data, species, and workflows, while restricting unnecessary elements.
+
+## Example 3: (todo)
 
 1. Go to the group you wish to configure (e.g., **Basic_Users**).
 2. Open the **Relations** tab.
