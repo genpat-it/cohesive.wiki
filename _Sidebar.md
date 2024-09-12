@@ -11,5 +11,5 @@
    - [Users](Users)
    - [Users and Groups](Users-and-Groups)
    - [Profiles](Profiles)
-   - [Applicants and Applicants](Applicants-and-Applicants)
+   - [Relations between Applicants](Relations-between-Applicants)
 - [Analyses Management](Analyses-Managament)
