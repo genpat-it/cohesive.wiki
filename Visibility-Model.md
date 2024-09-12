@@ -153,8 +153,11 @@ This visibility model ensures that users can access and analyze only the data pe
 
 # Final Diagram
 
+This will be the final visibility model we aim to achieve by the end of this section, "Organizational Setup."
+
 ```
 ONE_HEALTH
+│   ├── Sources: G1
 │
 ├── Groups:
 │   └── ONE_HEALTH_MANAGERS
