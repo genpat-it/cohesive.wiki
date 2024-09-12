@@ -14,3 +14,4 @@
    - [Relations between Applicants](Relations-between-Applicants)
    - [Menu](Menu)
 - [Analyses Management](Analyses-Managament)
+   - [Analysis Types](Analysis-Types)
