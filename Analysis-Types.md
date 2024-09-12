@@ -27,7 +27,7 @@ To create a new analysis type, follow these steps:
    You will be presented with the following fields to complete:
    
    - **Code**: Enter a unique code to identify the analysis type (required).
-   - **Source**: Select the relevant source associated with this analysis type.
+   - **Source**: Select the relevant [Source](./Sources) associated with this analysis type.
    - **Description**: Provide a brief description of the analysis type (e.g., "Whole Genome Sequencing", "Viral Strain Analysis", etc.).
    - **Notes**: Add any additional notes or details that are useful for future reference (optional).
 
