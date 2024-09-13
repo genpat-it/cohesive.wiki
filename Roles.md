@@ -1,5 +1,4 @@
-**`Data Management`**  
-This task should be performed in the **Data Management** section.
+**`Data Management`** This task should be performed in the **Data Management** section.
 
 # Accessing to Roles
 
