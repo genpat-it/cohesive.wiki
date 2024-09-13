@@ -11,8 +11,10 @@ The **Nextflow** framework provides flexibility and scalability in running scrip
 
 ### Naming Convention for Steps
 COHESIVE follows a specific **naming convention** for the **Nextflow** script files associated with steps:
-- The filename should follow this format:  
-  `step_CLASSE_ACCERTAMENTO_METODO.nf`
+
+- The filename should follow this format:
+  `step_CLASS_EXAM_METHOD.nf`
+
 - This format helps to identify the class of analysis (e.g., assembly, preprocessing), the specific method or tool, and the workflow step it represents.
 
 **Example**:
