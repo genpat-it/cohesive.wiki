@@ -22,7 +22,7 @@
        - [Result Types](Result-Types)
        - [Analysis Types](Analysis-Types)
        - [Steps](Steps)
-       - [Link Dashboard](Link-Dashboard)
+       - [Steps in the Dashboard](Steps-in-the-Dashboard)
 - [Nextflow](Nextflow)
 - [Common Issues](Common-Issues)
 - [Advanced](Advanced)
