@@ -28,7 +28,7 @@ To create a new analysis tool, follow these steps:
    
    - **Code**: Enter a unique code to identify the tool (e.g., `tool_1`).
    - **Source**: Select the relevant **Source** associated with this tool (e.g., `BIOINFONAS`).
-   - **Description**: Provide a brief description of the tool (e.g., "Tool for trimming reads").
+   - **Description**: Provide a brief description of the tool (e.g., "Tool 1").
    - **Files RGXP**: Ignore this field.
    - **Input RGXP**: Ignore this field.
    - **Notes**: Add any additional notes or details that are useful for future reference (optional).
@@ -45,7 +45,7 @@ To create a new analysis tool, follow these steps:
 ## Tool 1:
 - **Code**: `tool_1`
 - **Source**: `BIOINFONAS`
-- **Description**: "Tool for trimming reads"
+- **Description**: "Tool 1"
 - **Files RGXP**: (leave blank)
 - **Input RGXP**: (leave blank)
 - **Notes**: "My first tool"
@@ -53,7 +53,7 @@ To create a new analysis tool, follow these steps:
 ## Tool 2 Version 1:
 - **Code**: `tool_2_ver1`
 - **Source**: `BIOINFONAS`
-- **Description**: "Version 1 of tool for genome assembly"
+- **Description**: "Tool 2 Version 1"
 - **Files RGXP**: (leave blank)
 - **Input RGXP**: (leave blank)
 - **Notes**: "My second tool"
@@ -61,7 +61,7 @@ To create a new analysis tool, follow these steps:
 ## Tool 2 Version 2:
 - **Code**: `tool_2_ver2`
 - **Source**: `BIOINFONAS`
-- **Description**: "Version 2 of tool for genome assembly"
+- **Description**: "Tool 2 Version 2"
 - **Files RGXP**: (leave blank)
 - **Input RGXP**: (leave blank)
 - **Notes**: "My third tool"
