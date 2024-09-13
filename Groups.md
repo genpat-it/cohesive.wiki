@@ -1,5 +1,4 @@
-**`Administration`**  
-This task should be performed in the **Administration** panel.
+**`Administration`** This task should be performed in the **Administration** panel.
 
 **Groups** represent sets of users who share similar roles or permissions within the system. Managing groups allows you to define who has access to specific features, data, and functionalities within the platform.
 
