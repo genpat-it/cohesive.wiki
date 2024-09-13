@@ -22,5 +22,6 @@
        - [Analysis Types](Analysis-Types)
        - [Creating Steps](Creating-Steps)
        - [Creating Menu](Creating-Menu)
+- [Nextflow](Nextflow)
 - [Common Issues](Common-Issues)
 - [Advanced](Advanced)
