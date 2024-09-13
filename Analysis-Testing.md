@@ -1,7 +1,4 @@
-# Analysis Testing
-
-**`Data Management`**  
-This task should be performed after configuring the steps and ensuring that the Nextflow scripts are properly set up for each step.
+**`Data Management`**  This task should be performed after configuring the steps and ensuring that the Nextflow scripts are properly set up for each step.
 
 In this section, we will guide you through the process of testing your analysis workflow. This involves uploading the necessary input files, running the analyses, and verifying the results.
 
