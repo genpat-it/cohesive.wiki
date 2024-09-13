@@ -17,4 +17,6 @@
    - [Hierarchies](Hierarchies)
    - [Steps and Modules](Steps-and-Modules)
    - [Steps](Steps)
+       - [Tools](Tools)
+       - [Results](Results)
        - [Analysis Types](Analysis-Types)
