@@ -1,5 +1,4 @@
-**`Data Management`**  
-This task should be performed in the **Data Management** panel.
+**`Data Management`** This task should be performed in the **Data Management** panel.
 
 In this section, we will go over how to create and manage **Steps** within the system. **Steps** represent individual processes or actions in a workflow and are defined using Nextflow scripts. Each step corresponds to a specific tool and can process data through a sequence of operations.
 
