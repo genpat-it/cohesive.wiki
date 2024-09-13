@@ -2,21 +2,21 @@
 
 In this section, we will guide you through the process of testing your analysis workflow. This involves uploading the necessary input files, running the analyses, and verifying the results.
 
-## Steps for Testing the Workflow
+# Steps for Testing the Workflow
 
 Now that you have configured your steps and ensured that the Nextflow scripts are associated with each step, it's time to run the tests. This testing process will confirm that the steps execute correctly and produce the expected results.
 
-### 1. Upload Input Data
+## 1. Upload Input Data
 
 Before running any analyses, you need to upload the input data (in this case, FASTQ files).
 
 - **Navigate to**:  
-  Go to **Samples** → **Upload**.
+  Go to **Uploads** from the Welcome page.
   
 - **Upload the FASTQ Files**:  
   Select your **FASTQ** files (raw sequencing reads) and upload them. These files will serve as input for **Analysis 1**.
 
-### 2. Run Analysis 1
+## 2. Run Analysis 1
 
 - **Navigate to Run Analyses**:  
   Go to **Run analyses** from the main menu and select **My Collection** → **MyStep1**.
@@ -30,7 +30,7 @@ Before running any analyses, you need to upload the input data (in this case, FA
 - **Wait for Results**:  
   After launching, the system will process the analysis based on the Nextflow script. Wait for the analysis to complete and ensure that it generates the expected output (files with the `.tool1` extension).
 
-### 3. Run Analysis 2
+## 3. Run Analysis 2
 
 Once **Analysis 1** has completed, you will use its output as the input for **Analysis 2**.
 
@@ -51,7 +51,7 @@ Once **Analysis 1** has completed, you will use its output as the input for **An
 - **Wait for Results**:  
   Once again, wait for the system to complete the processing and verify that the correct output is generated (files with the `.tool2` extension).
 
-### 4. Verify Results
+## 4. Verify Results
 
 - **Check Output**:  
   For both steps, ensure that the outputs generated match the expected file formats:
@@ -61,12 +61,12 @@ Once **Analysis 1** has completed, you will use its output as the input for **An
 - **Review Logs**:  
   Review the logs from the execution to ensure that the analyses ran successfully without errors.
 
-## Notes
+# Notes
 
 - Ensure that the **Nextflow** scripts are correctly written and placed in the appropriate directories (`steps/` for Step 1 and Step 2 scripts).
 - The output from **Analysis 1** must match the input format required by **Analysis 2** for the workflow to proceed without issues.
 
-## Conclusion
+# Conclusion
 
 By following these steps, you can verify that the analysis workflow you configured is functioning as expected. This process ensures that your data is processed correctly and that each step is executed using the appropriate tools.
 
