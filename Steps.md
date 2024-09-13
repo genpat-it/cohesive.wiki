@@ -18,12 +18,15 @@ As a result, we will create three tools and two steps. The first step will use *
 2. **Input**:
    - The input for **tool_1** will be raw sequencing reads in the form of **FASTQ files**.
    
-3. **Step Definition**:
+3. **Output**:
+   - **step_1** will produce output files with the `.tool1` extension.
+
+4. **Step Definition**:
    - A Nextflow script will be created for **tool_1** in the `steps/` directory.
    - Example filename: `step_1PP_rawreads_tool_1.nf`
    - This script will define how **tool_1** processes the raw reads.
 
-4. **Associated Analysis**:
+5. **Associated Analysis**:
    - A new analysis will be created and associated with this step, which will be visible in the **Menu** under the relevant analysis type.
 
 ## Step 2: Using tool_2 with Multiple Versions
@@ -32,16 +35,19 @@ As a result, we will create three tools and two steps. The first step will use *
    - **tool_2** is used in the second step of the workflow, and it has two versions: **tool_2_ver1** and **tool_2_ver2**. The user can choose either version depending on the requirements.
 
 2. **Input**:
-   - The input for **tool_2** (both versions) will be the output generated from **step_1**.
+   - The input for **tool_2** (both versions) will be the output generated from **step_1** (i.e., the files with the `.tool1` extension).
 
-3. **Step Definition**:
+3. **Output**:
+   - **step_2** will produce output files with the `.tool2` extension.
+
+4. **Step Definition**:
    - A Nextflow script will be created for each version of **tool_2** in the `steps/` directory.
    - Example filenames:
      - `step_2AS_output_tool_2_ver1.nf`
      - `step_2AS_output_tool_2_ver2.nf`
    - These scripts will define how **tool_2_ver1** and **tool_2_ver2** process the input from **step_1** and generate the final output.
 
-4. **Associated Analysis**:
+5. **Associated Analysis**:
    - A new analysis will be created for both versions of **tool_2** and linked to the **Menu** under the appropriate analysis category. Each version of the tool will have its own entry in the menu, allowing users to select the appropriate tool for their workflow.
 
 ## Workflow Summary
@@ -49,13 +55,13 @@ As a result, we will create three tools and two steps. The first step will use *
 1. **Step 1**:  
    - Tool: **tool_1**
    - Input: **Raw reads (FASTQ files)**
-   - Output: **Processed reads**
+   - Output: **Processed files with `.tool1` extension**
    - Analysis: **Associated with a menu item** in the system
 
 2. **Step 2**:  
    - Tool: **tool_2_ver1** or **tool_2_ver2**
-   - Input: **Processed reads (output from step_1)**
-   - Output: **Final processed data**
+   - Input: **Processed files from step_1 (with `.tool1` extension)**
+   - Output: **Final processed files with `.tool2` extension**
    - Analysis: **Associated with menu items** for **tool_2_ver1** and **tool_2_ver2**
 
 By structuring the workflow in this way, you can manage different tools and tool versions efficiently. The steps and Nextflow scripts are organized logically in the `steps/` directory, following the naming convention described in the [Steps and Module](./Steps-and-Module) page.
@@ -72,7 +78,7 @@ Each step follows the **Cohesive** naming convention to ensure consistency and c
 
 Once the steps and corresponding Nextflow scripts are created, you will need to associate the analyses with the **Menu**. This can be done by linking each analysis to a specific menu item, ensuring that users can access and run the analyses from the system’s user interface.
 
-Steps to add analysis to the menu:
+### Steps to Add Analysis to the Menu:
 1. Navigate to **Administration** → **Menu Configuration**.
 2. Select the appropriate section where the new analysis should appear.
 3. Add the analysis by linking it to the corresponding step’s workflow.
