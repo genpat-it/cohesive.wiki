@@ -24,6 +24,7 @@
        - [Steps](Steps)
        - [Steps in the Dashboard](Steps-in-the-Dashboard)
        - [Analysis Testing](Analysis-Testing)
+       - [Final Notes](Final-Notes)
 - [Nextflow](Nextflow)
 - [Common Issues](Common-Issues)
 - [Advanced](Advanced)
