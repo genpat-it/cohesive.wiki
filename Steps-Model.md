@@ -1,5 +1,3 @@
-# Steps
-
 In this example, we will create two steps based on two tools:
 1. **tool_1**
 2. **tool_2**
