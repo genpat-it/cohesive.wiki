@@ -1,18 +1,21 @@
-**`Data Management`** This task should be performed in the **Data Management** section.
+# Analysis Types
 
-In this section, you will learn how to create, manage, and assign **Analysis Types** to specific workflows. **Analysis Types** are crucial in categorizing the various types of analyses that can be run within the system. They help to define what kind of data processing, tests, or sequences of actions should be executed for each type of analysis.
+**`Data Management`**  
+This task should be performed in the **Data Management** section.
+
+In this section, you will learn how to create, manage, and assign **Analysis Types** to specific workflows. **Analysis Types** are essential for organizing and categorizing the various types of analyses that can be executed within the system. They define the processes, tests, or sequences of actions that are applied to data within a particular workflow.
 
 ## Accessing the Analysis Types Section
 
 You can access the **Analysis Types** section in the following ways:
 
 1. **Direct Link**:  
-   You can navigate directly to the **Analysis Types** management page by using the following link:  
+   Navigate directly to the **Analysis Types** management page by using the following link:  
    `<http://your_instance:your_port/cmdbuild/ui/#classes/T_ESAME_ACCERTAMENTO/cards>`
 
 2. **Navigation Menu**:  
-   You can also access the **Analysis Types** section via the main menu:  
-   **Data Management** → **Others** → **List of Analysis Types**
+   You can also access the **Analysis Types** section through the main menu:  
+   **Data Management** → **Analyses** → **List of Analysis Types**
 
 This will open the page where you can create, edit, and manage different analysis types used in the system.
 
@@ -25,32 +28,35 @@ To create a new analysis type, follow these steps:
 
 2. **Fill in the Details**:  
    You will be presented with the following fields to complete:
-   
-   - **Code**: Enter a unique code to identify the analysis type (required).
-   - **Source**: Select the relevant [Source](./Sources) associated with this analysis type.
-   - **Description**: Provide a brief description of the analysis type (e.g., "Whole Genome Sequencing", "Viral Strain Analysis", etc.).
-   - **Notes**: Add any additional notes or details that are useful for future reference (optional).
+
+   - **Code**: Enter a unique identifier for the analysis type (e.g., `Analysis1`).
+   - **Source**: `BIOINFONAS`.
+   - **Description**: Provide a brief description of the analysis type (e.g., "My First Analysis").
+   - **Notes**: Add any additional notes or details that may be useful for future reference (optional).
 
 3. **Save the Analysis Type**:  
    After filling in all required fields, click **Save** to create the new analysis type. Alternatively, click **Save and close** to create the analysis type and return to the main page.
 
 ## Why Analysis Types Are Important
 
-**Analysis Types** are critical to the overall functioning of the system, as they define the workflows and data transformations that need to be applied to different datasets. They help standardize the way data is processed, categorized, and visualized within the system. Assigning specific analysis types ensures that the right tools, pipelines, and resources are allocated for a given sample or study.
+**Analysis Types** are critical to the overall functioning of the system, as they define the workflows and data transformations that need to be applied to different datasets. They help standardize how data is processed, categorized, and visualized. Assigning specific analysis types ensures that the correct tools, pipelines, and resources are allocated for a given sample or study.
 
-# Exercise
+By defining analysis types, you can control the system's behavior in handling various datasets, making it easier to execute different workflows based on the analysis needs.
 
-Try to create a new analysis type in the system following the instructions provided above.
+## Exercise: Creating New Analysis Types
 
-1. Access the **Analysis Types** section.
-2. Click on **Add card**.
-3. Fill in the following details:
-   - **Code**: `my_analysis`
-   - **Source**: Select any relevant source from the list (e.g., `G1`).
-   - **Description**: Enter a description such as `Custom Analysis for Testing`.
-   - **Notes**: Optionally, add any further details or specifications.
+Create two analysis types for the two tools previously described:
 
-4. Save the new analysis type and confirm that it appears in the **List of Analysis Types**.
+1. **Tool 1 Analysis**:
+   - **Code**: `tool_1_analysis`
+   - **Source**: Select `BIOINFONAS` or the appropriate source.
+   - **Description**: Provide a description such as "Analysis for Tool 1".
+   - **Notes**: Optionally, add details for future reference.
 
-This exercise will help you understand how to manage and create new analysis types for workflows within the system.
+2. **Tool 2 Analysis**:
+   - **Code**: `tool_2_analysis`
+   - **Source**: Select `BIOINFONAS` or the appropriate source.
+   - **Description**: Provide a description such as "Analysis for Tool 2".
+   - **Notes**: Optionally, add details for future reference.
 
+After creating these analysis types, ensure that they appear in the **List of Analysis Types** and are ready to be associated with workflows.
