@@ -1,6 +1,3 @@
-
-# Nextflow Script Creation
-
 To create a new step or module in the **Cohesive** system, follow the instructions below.
 
 ## Preliminary Operations
