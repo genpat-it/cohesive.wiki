@@ -18,5 +18,5 @@
    - [Steps and Modules](Steps-and-Modules)
    - [Steps](Steps)
        - [Tools](Tools)
-       - [Results](Results)
+       - [Result Types](Result-Types)
        - [Analysis Types](Analysis-Types)
