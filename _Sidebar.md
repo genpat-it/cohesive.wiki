@@ -16,4 +16,5 @@
 - [Analyses Management](Analyses-Managament)
    - [Hierarchies](Hierarchies)
    - [Steps and Modules](Steps-and-Modules)
-   - [Analysis Types](Analysis-Types)
+   - [Steps](Steps)
+       - [Analysis Types](Analysis-Types)
