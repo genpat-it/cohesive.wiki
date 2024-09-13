@@ -26,6 +26,7 @@
        - [Analysis Testing](Analysis-Testing)
        - [Final Notes](Final-Notes)
    - [Modeling Modules](Modeling-Modules)
+       - [Modules in the Dashboard](Modules-in-the-Dashboard)
 - [Nextflow](Nextflow)
 - [Common Issues](Common-Issues)
 - [Advanced](Advanced)
