@@ -87,6 +87,8 @@ In this repository, you will find various **Nextflow** scripts organized into fo
 - **`pipelines/`**: This directory contains more complex scripts that aggregate multiple steps or modules to form a complete **pipeline**.
   - Example: `pipelines/wgs_pipeline.nf` — A pipeline script that may include preprocessing, assembly, and annotation.
 
+> **Note**: In **Cohesive**, only **steps** and **modules** are recognized as key components of workflows. The other directories, such as **multi** and **pipelines**, are created to logically organize Nextflow scripts and improve folder management but are not directly recognized by the system.
+
 # Organizing Nextflow Scripts with Symlinks
 
 One of the key benefits of using **symlinks** in **Nextflow** workflows is that it allows for better organization and reuse of scripts. Instead of duplicating scripts across different directories, you can create symbolic links (symlinks) to reference the same script in different contexts.
