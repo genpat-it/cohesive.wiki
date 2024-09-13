@@ -1,1 +1,234 @@
-(todo)
+
+# Nextflow Script Creation
+
+To create a new step or module in the **Cohesive** system, follow the instructions below.
+
+## Preliminary Operations
+
+Start by copying a Nextflow file (`step*.nf`) from an existing step within the same class (e.g., `1PP`, `2AS`, etc.) if possible, or take one with similar input requirements.
+
+Rename the file following the naming convention: `step_CLASSE_ACCERTAMENTO_METODO.nf`.
+
+### Example
+
+```
+step_1PP_hostdepl__minimap2.nf
+```
+
+- **STEP** = `1PP_hostdepl` → Step Class and Accertamento name
+- **METHOD** = `minimap2` → Primary tool used in the step
+
+---
+
+## Including Common Functions and Defining Global Variables
+
+At the start of the script, include useful general functions for handling input data and setting parameters. These are pre-written by **Andrea** and explained in the "General Functions" section. Below is an example:
+
+```bash
+nextflow.enable.dsl=2
+
+include { parseMetadataFromFileName;executionMetadata;taskMemory;stepInputs;extractKey } from '../functions/common.nf'
+include { getSingleInput;isCompatibleWithSeqType;getReference;getRisCd} from '../functions/parameters.nf'
+```
+
+Next, define some global variables. If you copied a previous workflow, modify and rename the variables accordingly:
+
+```bash
+def ex = executionMetadata()
+
+def STEP = '1PP_filtering'
+def METHOD = 'minimap2'
+def ENTRYPOINT = "step_${STEP}__${METHOD}"
+```
+
+If the step uses a database or schema with a specific path, define these paths at the beginning of the workflow:
+
+```bash
+def SPECIES_SCHEMA = [
+  listeria_monocytogenes : ['listeria_monocytogenes_chewie_220623_180354']
+]
+
+def SCHEMAS = [
+  listeria_monocytogenes_chewie_220623_180354 : "/mnt/biowork/databases/PROGRAMS/chewie-ns Listeria_monocytogenes_Pasteur_cgMLST_2022-06-23T18_03_54.613576",
+]
+
+def TRANSCODING_READY = [
+  'listeria_monocytogenes_chewie_220623_180354'
+]
+
+CHEWBBACA_ION_PARAMS = [
+  'listeria_monocytogenes': [
+    size_threshold: 0.1,
+    blast_score_ratio: 0.6
+  ]
+]
+```
+
+---
+
+## Defining Workflow Inputs
+
+In the last part of the file (the first part executed), invoke the workflows that handle input data. These can also retrieve accessory inputs like **Host** or **Reference**.
+
+### Example for a step processing a single sample:
+
+```bash
+workflow {
+    step_2AS_denovo__spades(getSingleInput())
+}
+```
+
+### Example with host input:
+
+```bash
+workflow {    
+    input = getSingleInput()
+      .combine(getHostUnkeyed())
+    step_1PP_hostdepl__bowtie(input)    
+}
+```
+
+### Example with reference input:
+
+```bash
+workflow {
+    getSingleInput().cross(getReference('fa')) { extractKey(it) }
+      .multiMap { 
+          reads: it[0], // riscd, R[]
+          refs:  it[1][1..3] // riscd, code, path
+      }.set { input }
+    step_2AS_mapping__medaka(input.reads, input.refs)
+}
+```
+
+### Example with long reads:
+
+```bash
+workflow {  
+    step_2AS_hybrid__unicycler(getSingleInput(), getLongReads())
+}
+```
+
+---
+
+## Defining the Main Workflow
+
+Rename the workflow following the naming convention and define the **take**, **main**, and **emit** sections. Here’s an example:
+
+```bash
+workflow step_1PP_hostdepl__minimap2 {
+    take: 
+      reads
+      host
+    main:
+      minimap2(reads, host).sam | samtools
+    emit:
+      samtools.out.depleted 
+}
+```
+
+### Example with multiple main functions:
+
+```bash
+workflow step_4TY_cgMLST__chewbbacaefsa {
+    take: 
+      assembly
+      genus_species
+      schema
+    main:
+      chewbbaca_result = chewbbaca(assembly, genus_species, schema)
+      hashing(chewbbaca_result.alleles)
+      chewbbaca_check(chewbbaca_result.stats)
+      chewbbaca_transcoding(chewbbaca_result.alleles_with_new)
+}
+```
+
+---
+
+## Process to Run a Tool/Command
+
+By convention, name the process after the tool you are using.
+
+### Example:
+
+```bash
+process minimap2 {
+    container 'quay.io/biocontainers/minimap2:2.17--h5bf99c6_3'
+
+    memory { taskMemory(200.MB, task.attempt) }
+    cpus 16
+
+    tag "${md?.cmp}/${md?.ds}/${md?.dt}"
+    
+    when: 
+      isCompatibleWithSeqType(reads, ['nanopore'], task.process)
+```
+
+---
+
+## Convention for Storing Data in Memory
+
+The string `"${md?.cmp}/${md?.ds}/${md?.dt}"` follows a specific convention used by **Cohesive** to store metadata about the current task. Here’s a breakdown of each part:
+
+- **`md?.cmp`**:  
+  Represents the **component** of the metadata. It identifies the specific type of component or operation being performed. For example, this could indicate a particular tool or method.
+  
+- **`md?.ds`**:  
+  Refers to the **dataset** associated with the task. This provides a way to track which dataset or sample the current operation is being applied to. It might be a unique identifier or name of the dataset.
+
+- **`md?.dt`**:  
+  Refers to the **date/time** (or timestamp) of the task execution. It allows tracking when the task was run and ensures the correct sequencing of operations.
+
+This metadata structure helps ensure that logs, outputs, and temporary files can be identified, organized, and traced back to their originating step, dataset, and time of execution.
+
+---
+
+### Main Process Sections:
+
+#### Input Block
+
+Define the inputs passed from the workflow's **main** function (usually as a tuple).
+
+```bash
+    input:
+      tuple val(riscd_input), path(reads), val(host)
+```
+
+#### Output Block
+
+Define the expected output. Outputs listed under **emit** are stored in a variable for later use in other processes or modules.
+
+```bash
+    output:
+      tuple val(riscd), path('*.fastq.gz'), emit: depleted
+      path '*'
+      path '{*.sh,*.log}', hidden: true
+```
+
+#### Publish Directory
+
+By convention, logs and executables are saved in the **meta** folder.
+
+```bash
+    publishDir mode: 'rellink', "${params.outdir}/${md.anno}/${md.cmp}/${STEP}/${md.ds}-${ex.dt}_${METHOD}/meta", pattern: '.command.log', saveAs: { "${base}_samtools.log" }
+    publishDir mode: 'rellink', "${params.outdir}/${md.anno}/${md.cmp}/${STEP}/${md.ds}-${ex.dt}_${METHOD}/meta", pattern: '.command.sh', saveAs: { "${base}_samtools.cfg" }
+```
+
+#### Script Block
+
+Define the variables for the command line and specify the command within triple quotes.
+
+```bash
+    script:
+      (t1,t2) = (reads instanceof java.util.Collection) ? reads : [reads, null]
+      md = parseMetadataFromFileName(t1.getName())
+      base = "${md.ds}-${ex.dt}_${md.cmp}_${METHOD}"
+      riscd = getRisCd(md, ex, STEP, METHOD)      
+      '''
+        minimap2 -a ${host} ${t1} | samtools view -b -o ${base}.bam -
+      '''
+```
+
+---
+
+This structure allows for flexibility when designing workflows or steps in **Nextflow**, adhering to the **Cohesive** system standards for script organization and execution.
