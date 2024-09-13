@@ -29,8 +29,8 @@ To create a new analysis tool, follow these steps:
    - **Code**: Enter a unique code to identify the tool (e.g., `tool_1`).
    - **Source**: Select the relevant **Source** associated with this tool (e.g., `BIOINFONAS`).
    - **Description**: Provide a brief description of the tool (e.g., "Tool for trimming reads").
-   - **Files RGXP**: Define the file extension that this tool will generate (e.g., `.tool1`).
-   - **Input RGXP**: Define the input format for the tool (e.g., `.fastq` for raw reads).
+   - **Files RGXP**: Ignore this field.
+   - **Input RGXP**: Ignore this field.
    - **Notes**: Add any additional notes or details that are useful for future reference (optional).
 
 3. **Save the Tool**:
@@ -86,4 +86,3 @@ Each tool can be linked to multiple steps, and new tools can be added as needed 
 ---
 
 By managing tools efficiently, the **Cohesive** platform ensures a structured and flexible analysis pipeline, allowing users to tailor their workflows to specific needs.
-
