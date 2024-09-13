@@ -23,6 +23,7 @@
        - [Analysis Types](Analysis-Types)
        - [Steps](Steps)
        - [Steps in the Dashboard](Steps-in-the-Dashboard)
+       - [Analysis Testing](Analysis-Testing)
 - [Nextflow](Nextflow)
 - [Common Issues](Common-Issues)
 - [Advanced](Advanced)
