@@ -1,7 +1,4 @@
-# Analysis Types
-
-**`Data Management`**  
-This task should be performed in the **Data Management** section.
+**`Data Management`** This task should be performed in the **Data Management** section.
 
 In this section, you will learn how to create, manage, and assign **Analysis Types** to specific workflows. **Analysis Types** are essential for organizing and categorizing the various types of analyses that can be executed within the system. They define the processes, tests, or sequences of actions that are applied to data within a particular workflow.
 
