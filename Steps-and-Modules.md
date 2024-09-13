@@ -59,6 +59,14 @@ COHESIVE follows a specific **naming convention** for the **Nextflow** script fi
 - `step_2AS_denovo__flye.nf`  
   (Step for de novo assembly using the Flye method)
 
+## Example Workflow
+If you're performing a simple SNP analysis on bacterial samples, you might first use a `1PP` preprocessing step to clean the data, followed by a `2AS` assembly process to map the reads, and finish with a `SNP` analysis to identify variants.
+
+## Conclusion
+
+By following the naming convention, users can quickly identify the type of analysis and its focus. This structure also allows for easy navigation and organization of workflows within COHESIVE. Whether you're processing single samples, multiple datasets, or running complex pipelines, COHESIVE provides the tools you need to manage and analyze your data efficiently.
+By using this structured approach, COHESIVE ensures that analyses are both organized and efficient, providing comprehensive tools for a wide range of genomic research needs.
+
 # Modules
 
 - **Modules** are reusable components that represent a broader set of actions or functionalities. A module may encompass several tasks that can be reused across different workflows.
