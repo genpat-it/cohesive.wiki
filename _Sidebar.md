@@ -30,3 +30,4 @@
 - [Nextflow](Nextflow)
 - [Common Issues](Common-Issues)
 - [Advanced](Advanced)
+   - [JSON Configurations](JSON-Configurations)
