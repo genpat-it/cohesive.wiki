@@ -17,7 +17,7 @@
    - [Hierarchies](Hierarchies)
    - [Steps and Modules](Steps-and-Modules)
    - [Dashboard Extension](Dashboard-Extension)
-   - [Steps Model](Steps-Model)
+   - [Modeling Steps](Modeling-Steps)
        - [Tools](Tools)
        - [Result Types](Result-Types)
        - [Analysis Types](Analysis-Types)
