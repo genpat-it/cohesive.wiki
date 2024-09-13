@@ -5,7 +5,7 @@ In this section, we will explain how to ultimate the configuration of the dashbo
 ## Steps to finalize the configuration of the Dashboard
 
 1. **Navigate to Menu Configuration**  
-   To start, go to **Administration** → **Menu Configuration**.
+   To start, go to **Others** → **Configuration** → **Menu Configuration**.
 
 2. **Add Steps to the Collection previously created in [Dashboard Extension](./Dashboard-Extension)**  
 
