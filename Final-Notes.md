@@ -1,8 +1,8 @@
-In this example, we intentionally deviated from the standard naming conventions typically used in **Cohesive**. This was done for educational purposes to make the steps and configurations clearer. However, it is highly recommended that, in your actual implementations, you adopt a consistent naming convention that fits your organization's needs.
+In this example, we intentionally deviated from the standard naming conventions typically used in **COHESIVE**. This was done for educational purposes to make the steps and configurations clearer. However, it is highly recommended that, in your actual implementations, you adopt a consistent naming convention that fits your organization's needs.
 
 # Naming Convention and Hierarchy
 
-When working in **Cohesive**, defining a **clear and structured naming convention** is essential for maintaining an organized system. A well-defined naming strategy helps:
+When working in **COHESIVE**, defining a **clear and structured naming convention** is essential for maintaining an organized system. A well-defined naming strategy helps:
 
 - Ensure consistency across analyses, tools, and steps.
 - Facilitate collaboration among team members by creating an intuitive structure.
@@ -12,7 +12,7 @@ It is also crucial to create a **precise hierarchy** within the system. This inc
 
 # Configurations
 
-In this tutorial, we did not cover all the possible configurations that **Cohesive** allows. While we focused on the core aspects of setting up analyses and workflows, **Cohesive** provides **extensive features** and options for customizing your workflows, including:
+In this tutorial, we did not cover all the possible configurations that **COHESIVE** allows. While we focused on the core aspects of setting up analyses and workflows, **COHESIVE** provides **extensive features** and options for customizing your workflows, including:
 
 - Advanced parameters for defining step inputs and outputs.
 - Different result templates and processing options.
@@ -20,7 +20,7 @@ In this tutorial, we did not cover all the possible configurations that **Cohesi
 
 # Further Exploration
 
-To fully explore the potential of **Cohesive**, we recommend reviewing the **predefined steps** that come with the platform. These steps can serve as **valuable examples** to help you understand how to:
+To fully explore the potential of **COHESIVE**, we recommend reviewing the **predefined steps** that come with the platform. These steps can serve as **valuable examples** to help you understand how to:
 
 - Utilize the full range of configuration options.
 - Implement best practices for organizing workflows.
