@@ -12,8 +12,6 @@ Only the **essential elements** necessary for using the platform will be explain
 
 The pages in this wiki are organized in terms of the entry data, following the correct time of entry and association. This chronological ordering ensures that you can follow the progression of information in a logical sequence, making it easier to understand and apply the guidance provided.
 
-Only the **essential elements** necessary for using the platform will be explained here. Once these fundamentals are covered, diving deeper into the platform's features should feel almost natural and intuitive.
-
 # CMDBuild Documentation
 
 Since the web system is built using CMDBuild, we encourage you to consult the official CMDBuild manuals to fully understand the functionality and behavior of the graphical interfaces. You can access the CMDBuild documentation at the following link: [CMDBuild Documentation](https://www.cmdbuild.org/en/documentation)
