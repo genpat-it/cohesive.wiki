@@ -64,12 +64,119 @@ using this command:
 nextflow run test.nf -profile cohesive
 ```
 
+### Inspect an official run
+
+#### Overview
+This command is launched by Jenkins through the `process-nextflow` job and represents the execution of an NGS analysis pipeline. The configuration files `meta.config` and `jenkins.config` are generated within the Jenkins job and contain information about nodes and other system configurations.
+
+#### Command Structure
+```bash
+nextflow [options] run [workflow-options] <workflow-file> [parameters]
+```
+
+#### Base Options
+- `-q`: Quiet mode, reduces verbose output
+- `-log [file]`: Specifies the log file for execution
+  - Example: `/data/work/[timestamp]/pipeline_info/nxf-0.log`
+
+#### Configuration Files
+- `-c meta.config`: Contains execution metadata (node, build tag, commit ID, etc.)
+- `-c jenkins.config`: Contains Jenkins-specific configurations
+- `-params-file [file]`: JSON file containing additional parameters
+  - Example: `/data/work/[timestamp]/params.json`
+
+#### Directory Settings
+- `-work-dir`: Directory for temporary work files
+  - Example: `/data/work/[timestamp]/work/0`
+- `--tracedir`: Directory for execution trace files
+  - Example: `/data/work/[timestamp]/pipeline_info`
+- `--report_dir`: Directory for reports
+  - Example: `/data/work/[timestamp]/pipeline_info`
+- `--timeline_dir`: Directory for timeline files
+  - Example: `/data/work/[timestamp]/pipeline_info`
+- `--outdir`: Directory for final results
+  - Example: `/data/work/[timestamp]/results`
+
+#### Workflow File
+The file containing the workflow to execute:
+```bash
+/data/work/[timestamp]/ngsmanager/steps/step_1PP_trimming__trimmomatic.nf
+```
+
+#### Analysis Parameters
+- `--cmp`: Sample ID (e.g., `2024.EXT.0726.1343.110`)
+- `--riscd`: Dataset ID (e.g., `240726-020240726134311352-0SQ_rawreads-external`)
+- `--genus_species`: Target species (e.g., `Brucella_abortus`)
+- `--analysis_date`: Analysis date (e.g., `241111103036919`)
+
+#### Report Options
+- `-with-weblog`: Enables web logging
+- `--report_prefix`: Prefix for report files (e.g., `2024.EXT.0726.1343.110_`)
+- `--report_suffix false`: Disables report suffix
+- `--monochrome_logs`: Colorless log output
+
+#### Resource Limits
+- `--max_memory`: Maximum allocatable memory (e.g., `123089.MB`)
+- `--max_cpus`: Maximum number of usable CPUs (e.g., `192`)
+
+#### Directory Structure
+```
+/data/work/[timestamp]/
+├── pipeline_info/           # Directory for logs and reports
+│   ├── nxf-0.log           # Main log file
+│   └── ...                 # Other report files
+├── work/                   # Temporary work directory
+│   └── 0/                 # Subdirectory for current execution
+├── results/               # Directory for final results
+└── params.json           # Parameters file
+```
+
+#### Important Notes
+1. The directory structure follows a precise temporal pattern
+2. Configuration files (`meta.config` and `jenkins.config`) are dynamically generated
+3. Resources (memory and CPU) are calculated based on the execution node
+4. Reports and logs are organized in separate directories for better management
+
+#### Usage Examples
+##### Basic Execution
+```bash
+nextflow -q run workflow.nf --cmp SAMPLE_ID --riscd DATASET_ID
+```
+
+##### With Custom Resources
+```bash
+nextflow run workflow.nf --max_memory '64.GB' --max_cpus 16
+```
+
+##### With Custom Directories
+```bash
+nextflow run workflow.nf --outdir /custom/output --work-dir /custom/work
+```
+
+##### Full Example
+```bash
+nextflow -q -log pipeline_info/run.log run \
+    -c meta.config \
+    -c jenkins.config \
+    -params-file params.json \
+    -work-dir work/current \
+    --tracedir pipeline_info \
+    --outdir results \
+    workflow.nf \
+    --cmp SAMPLE_ID \
+    --riscd DATASET_ID \
+    --genus_species SPECIES \
+    -with-weblog \
+    --max_memory '64.GB' \
+    --max_cpus 16
+```
+
 #### Use a template
 Start by copying a Nextflow file (`step*.nf`) from an existing step within the same class (e.g., `1PP`, `2AS`, etc.) if possible, or take one with similar input requirements.
 
 Rename the file following the naming convention: `step_[class]_[assessment]__[method].nf`.
 
-##### Example
+###### Example
 
 ```
 step_1PP_hostdepl__minimap2.nf
