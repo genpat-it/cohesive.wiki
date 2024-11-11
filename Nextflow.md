@@ -69,6 +69,9 @@ nextflow run test.nf -profile cohesive
 #### Overview
 This command is launched by Jenkins through the [`process-nextflow`](https://github.com/genpat-it/cohesive-jenkins/blob/main/process-nextflow/Jenkinsfile) job and represents the execution of an NGS analysis pipeline. The configuration files `meta.config` and `jenkins.config` are generated within the Jenkins job and contain information about nodes and other system configurations.
 
+Important: 
+* Jenkins considers the `WORK_FOLDER` and the `SAMPLES_FOLDER` set in the [`.env`](https://github.com/genpat-it/cohesive/blob/main/.env) file for samples, logs, reports and outputs.
+
 #### Command Structure
 ```bash
 nextflow [options] run [workflow-options] <workflow-file> [parameters]
@@ -77,30 +80,30 @@ nextflow [options] run [workflow-options] <workflow-file> [parameters]
 #### Base Options
 - `-q`: Quiet mode, reduces verbose output
 - `-log [file]`: Specifies the log file for execution
-  - Example: `/data/work/[timestamp]/pipeline_info/nxf-0.log`
+  - Example: `${WORK_FOLDER}/[timestamp]/pipeline_info/nxf-0.log`
 
 #### Configuration Files
 - `-c meta.config`: Contains execution metadata (node, build tag, commit ID, etc.)
 - `-c jenkins.config`: Contains Jenkins-specific configurations
 - `-params-file [file]`: JSON file containing additional parameters
-  - Example: `/data/work/[timestamp]/params.json`
+  - Example: `${WORK_FOLDER}/[timestamp]/params.json`
 
 #### Directory Settings
 - `-work-dir`: Directory for temporary work files
-  - Example: `/data/work/[timestamp]/work/0`
+  - Example: `${WORK_FOLDER}/[timestamp]/work/0`
 - `--tracedir`: Directory for execution trace files
-  - Example: `/data/work/[timestamp]/pipeline_info`
+  - Example: `${WORK_FOLDER}/[timestamp]/pipeline_info`
 - `--report_dir`: Directory for reports
-  - Example: `/data/work/[timestamp]/pipeline_info`
+  - Example: `${WORK_FOLDER}/[timestamp]/pipeline_info`
 - `--timeline_dir`: Directory for timeline files
-  - Example: `/data/work/[timestamp]/pipeline_info`
+  - Example: `${WORK_FOLDER}/[timestamp]/pipeline_info`
 - `--outdir`: Directory for final results
-  - Example: `/data/work/[timestamp]/results`
+  - Example: `${WORK_FOLDER}/[timestamp]/results`
 
 #### Workflow File
 The file containing the workflow to execute:
 ```bash
-/data/work/[timestamp]/ngsmanager/steps/step_1PP_trimming__trimmomatic.nf
+${WORK_FOLDER}/[timestamp]/ngsmanager/steps/step_1PP_trimming__trimmomatic.nf
 ```
 
 #### Analysis Parameters
@@ -121,7 +124,7 @@ The file containing the workflow to execute:
 
 #### Directory Structure
 ```
-/data/work/[timestamp]/
+${WORK_FOLDER}/[timestamp]/
 ├── pipeline_info/           # Directory for logs and reports
 │   ├── nxf-0.log           # Main log file
 │   └── ...                 # Other report files
@@ -150,7 +153,7 @@ nextflow run workflow.nf --max_memory '64.GB' --max_cpus 16
 
 ##### With Custom Directories
 ```bash
-nextflow run workflow.nf --outdir /custom/output --work-dir /custom/work
+nextflow run workflow.nf --inputdir /custom/input --outdir /custom/output --work-dir /custom/work
 ```
 
 ##### Full Example
