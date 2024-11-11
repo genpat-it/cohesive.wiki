@@ -67,7 +67,7 @@ nextflow run test.nf -profile cohesive
 ### Inspect an official run
 
 #### Overview
-This command is launched by Jenkins through the `process-nextflow` job and represents the execution of an NGS analysis pipeline. The configuration files `meta.config` and `jenkins.config` are generated within the Jenkins job and contain information about nodes and other system configurations.
+This command is launched by Jenkins through the [`process-nextflow`](https://github.com/genpat-it/cohesive-jenkins/blob/main/process-nextflow/Jenkinsfile) job and represents the execution of an NGS analysis pipeline. The configuration files `meta.config` and `jenkins.config` are generated within the Jenkins job and contain information about nodes and other system configurations.
 
 #### Command Structure
 ```bash
