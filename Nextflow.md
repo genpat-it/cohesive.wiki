@@ -11,11 +11,19 @@ To create a new step or module in the **Cohesive** system, follow the instructio
 
 ## Preliminary Operations
 
+### Clone the Repository
+Clone the ngsmanager repository at https://github.com/genpat-it/cohesive-ngsmanager
+
+```
+$ git clone https://github.com/genpat-it/cohesive-ngsmanager
+```
+
+#### Use a template
 Start by copying a Nextflow file (`step*.nf`) from an existing step within the same class (e.g., `1PP`, `2AS`, etc.) if possible, or take one with similar input requirements.
 
 Rename the file following the naming convention: `step_[class]_[assessment]__[method].nf`.
 
-### Example
+##### Example
 
 ```
 step_1PP_hostdepl__minimap2.nf
