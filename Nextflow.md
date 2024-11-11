@@ -6,7 +6,7 @@ To create a new step or module in the **Cohesive** system, follow the instructio
 
 Start by copying a Nextflow file (`step*.nf`) from an existing step within the same class (e.g., `1PP`, `2AS`, etc.) if possible, or take one with similar input requirements.
 
-Rename the file following the naming convention: `step_CLASSE_ACCERTAMENTO_METODO.nf`.
+Rename the file following the naming convention: `step_[class]_[assessment]_[method].nf`.
 
 ### Example
 
