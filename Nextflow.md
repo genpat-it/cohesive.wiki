@@ -35,6 +35,35 @@ In this setup:
 
 These parameters allow flexibility for scaling the pipeline to various computational resources while maintaining efficient usage.
 
+### Profiles
+
+`nextflow.config` defines two profiles from scratch. You can add new profiles or override global parameters in the existing ones.
+
+Try `test.nf` script:
+```nextflow
+nextflow.enable.dsl=2
+
+process printProfileVariables {
+    debug true
+    
+    script:
+    """
+    echo "=== Profile Variables ==="
+    echo "Max memory: ${params.max_memory ?: 'undefined'}"
+    echo "Max CPUs: ${params.max_cpus ?: 'undefined'}"
+    """
+}
+
+workflow {
+    printProfileVariables()
+}
+```
+
+using this command:
+```
+nextflow run test.nf -profile cohesive
+```
+
 #### Use a template
 Start by copying a Nextflow file (`step*.nf`) from an existing step within the same class (e.g., `1PP`, `2AS`, etc.) if possible, or take one with similar input requirements.
 
