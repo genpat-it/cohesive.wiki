@@ -18,6 +18,23 @@ Clone the ngsmanager repository at https://github.com/genpat-it/cohesive-ngsmana
 $ git clone https://github.com/genpat-it/cohesive-ngsmanager
 ```
 
+### Configuration
+
+The `nextflow.config` file in Nextflow defines numerous global parameters that can be customized to adapt the pipeline to different environments or specific computational requirements.
+
+For instance, the following lines define the maximum amount of memory and CPU resources available to the pipeline:
+
+```nextflow
+def MAX_MEMORY = System.getenv("NXF_EXECUTOR_MEMORY") ?: '200.GB'
+def MAX_CPU = System.getenv("NXF_EXECUTOR_CPU") ?: '64'
+```
+
+In this setup:
+- `MAX_MEMORY` sets a default maximum memory allocation of `200 GB`, which can be overridden by setting the `NXF_EXECUTOR_MEMORY` environment variable.
+- `MAX_CPU` sets the default maximum number of CPU cores to `64`, which can similarly be overridden by setting the `NXF_EXECUTOR_CPU` environment variable.
+
+These parameters allow flexibility for scaling the pipeline to various computational resources while maintaining efficient usage.
+
 #### Use a template
 Start by copying a Nextflow file (`step*.nf`) from an existing step within the same class (e.g., `1PP`, `2AS`, etc.) if possible, or take one with similar input requirements.
 
