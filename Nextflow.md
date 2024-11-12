@@ -35,6 +35,23 @@ In this setup:
 
 These parameters allow flexibility for scaling the pipeline to various computational resources while maintaining efficient usage.
 
+You can change these settings also using system environment variables:
+
+```bash
+export NXF_EXECUTOR_MEMORY='200.GB'
+export NXF_EXECUTOR_CPU=64
+```
+
+You can switch also NXF version globally as described [here](https://www.nextflow.io/docs/latest/install.html):
+
+```bash
+export NXF_VER=24.04.2.5914
+```
+
+### Global Variables
+
+
+
 ### Profiles
 
 `nextflow.config` defines two profiles from scratch. You can add new profiles or override global parameters in the existing ones.
@@ -176,11 +193,17 @@ nextflow -q -log pipeline_info/run.log run \
     --max_cpus 16
 ```
 
-#### Run an existing step
+### Run an existing step
 
 Requirements:
 1. There's an uploaded Sample in the Cohesive platform
-1. We want to execute the `fastp` step
+
+Steps:
+1. create a new profile `development.config` in the `profiles` folder and copy the content of the [`jenkins.config`](http://your_jenkins_instance:your_jenkins_port/manage/configfiles/editConfig?id=ngsmanager)
+2. Grab the Id of the uploaded Sample in Jenkins (example: `2024.EXT.0801.0922.250`, using the field `Code` in the Samples page)
+3. Grab the riscd (example: `240801-020240801092225059-0SQ_rawreads-external`, using the field `Code` in the Analysis Results page filtering by the Id of the sample)
+
+>Remember: In Cohesive, any `riscd` ending with `-external` indicates the upload step.
 
 #### Use a template
 Start by copying a Nextflow file (`step*.nf`) from an existing step within the same class (e.g., `1PP`, `2AS`, etc.) if possible, or take one with similar input requirements.
@@ -200,7 +223,8 @@ step_1PP_hostdepl__minimap2.nf
 
 ## Including Common Functions and Defining Global Variables
 
-At the start of the script, include useful general functions for handling input data and setting parameters. These are pre-written by **Andrea** and explained in the "General Functions" section. Below is an example:
+At the start of the script, include useful general functions for handling input data and setting parameters.
+Below is an example:
 
 ```bash
 nextflow.enable.dsl=2
