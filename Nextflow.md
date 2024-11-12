@@ -204,6 +204,7 @@ Steps:
 3. Grab the riscd (example: `240625-10520240625094326613-2AS_import-external`, using the field `Code` in the Analysis Results page filtering by the Id of the sample)
 
 >Remember: In Cohesive, any `riscd` ending with `-external` indicates the upload step.
+
 >Tip: The riscd parameter generally serves as the input for the analysis. Initially, this is often a FASTA or FASTQ file, so you’ll typically use the upload or import `riscd` for the input.
 
 Execute the step with the following command:
