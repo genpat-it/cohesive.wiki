@@ -39,6 +39,8 @@ These parameters allow flexibility for scaling the pipeline to various computati
 
 `nextflow.config` defines two profiles from scratch. You can add new profiles or override global parameters in the existing ones.
 
+> Remember: the `nextflow.config` file is always read and executed by Nextflow when a workflow is started.
+
 Try `test.nf` script:
 ```nextflow
 nextflow.enable.dsl=2
@@ -64,7 +66,7 @@ using this command:
 nextflow run test.nf -profile cohesive
 ```
 
-### Inspect an official run
+### Inspect a nextflow run by Jenkins
 
 #### Overview
 This command is launched by Jenkins through the [`process-nextflow`](https://github.com/genpat-it/cohesive-jenkins/blob/main/process-nextflow/Jenkinsfile) job and represents the execution of an NGS analysis pipeline. The configuration files `meta.config` and `jenkins.config` are generated within the Jenkins job and contain information about nodes and other system configurations.
@@ -173,6 +175,12 @@ nextflow -q -log pipeline_info/run.log run \
     --max_memory '64.GB' \
     --max_cpus 16
 ```
+
+#### Run an existing step
+
+Requirements:
+1. There's an uploaded Sample in the Cohesive platform
+1. We want to execute the `fastp` step
 
 #### Use a template
 Start by copying a Nextflow file (`step*.nf`) from an existing step within the same class (e.g., `1PP`, `2AS`, etc.) if possible, or take one with similar input requirements.
