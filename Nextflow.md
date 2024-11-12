@@ -213,7 +213,7 @@ nextflow -q -c profiles/development.config run steps/step_4TY_lineage__westnile.
 
 The output should be:
 ```
-[:~/cohesive-ngsmanager]$ nextflow -c profiles/development.config run steps/step_4TY_lineage__westnile.nf --cmp 2024.EXT.0625.0943.26105 --riscd 240625-10520240625094326613-2AS_import-external
+[~/cohesive-ngsmanager]$ nextflow -c profiles/development.config run steps/step_4TY_lineage__westnile.nf --cmp 2024.EXT.0625.0943.26105 --riscd 240625-10520240625094326613-2AS_import-external
 
  N E X T F L O W   ~  version 24.04.2
 
