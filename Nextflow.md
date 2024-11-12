@@ -1,6 +1,6 @@
 ## Introduction
 
-The Nextflow version used in this wiki is: _24.04.2.5914_
+This guide explains how to create a new step or module in the Cohesive system using Nextflow version *24.04.2.5914*.
 
 ```
 $ nextflow -v
