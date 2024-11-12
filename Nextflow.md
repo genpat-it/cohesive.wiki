@@ -200,10 +200,44 @@ Requirements:
 
 Steps:
 1. create a new profile `development.config` in the `profiles` folder and copy the content of the [`jenkins.config`](http://your_jenkins_instance:your_jenkins_port/manage/configfiles/editConfig?id=ngsmanager)
-2. Grab the Id of the uploaded Sample in Jenkins (example: `2024.EXT.0801.0922.250`, using the field `Code` in the Samples page)
-3. Grab the riscd (example: `240801-020240801092225059-0SQ_rawreads-external`, using the field `Code` in the Analysis Results page filtering by the Id of the sample)
+2. Grab the Id of the uploaded Sample in Jenkins (example: `2024.EXT.0625.0943.26105`, using the field `Code` in the Samples page)
+3. Grab the riscd (example: `240625-10520240625094326613-2AS_import-external`, using the field `Code` in the Analysis Results page filtering by the Id of the sample)
 
 >Remember: In Cohesive, any `riscd` ending with `-external` indicates the upload step.
+>Tip: The riscd parameter generally serves as the input for the analysis. Initially, this is often a FASTA or FASTQ file, so you’ll typically use the upload or import `riscd` for the input.
+
+Execute the step with the following command:
+```bash
+nextflow -q -c profiles/development.config run steps/step_4TY_lineage__westnile.nf --cmp 2024.EXT.0625.0943.26105 --riscd 240625-10520240625094326613-2AS_import-external
+```
+
+The output should be:
+```
+(base) [:~/cohesive-ngsmanager]$ nextflow -c profiles/development.config run steps/step_4TY_lineage__westnile.nf --cmp 2024.EXT.0625.0943.26105 --riscd 240625-10520240625094326613-2AS_import-external
+
+ N E X T F L O W   ~  version 24.04.2
+
+Launching `steps/step_4TY_lineage__westnile.nf` [suspicious_carlsson] DSL2 - revision: 1d56183756
+
+executor >  local (19)
+[cb/d89298] ste…le:snippy (2024.EXT.0625.0943.26105/DS10520240625094326613/DT240625) [100%] 9 of 9 ✔
+[9a/fa2c6d] ste…ols_depth (2024.EXT.0625.0943.26105/DS10520240625094326613/DT241112) [100%] 9 of 9 ✔
+[cb/3aece4] ste…selection (2024.EXT.0625.0943.26105/DS10520240625094326613/DT241112) [100%] 1 of 1 ✔
+
+[~/cohesive-ngsmanager]$ ls work/cb/3aece49fec907ebdcba16913efc3f8/
+DS10520240625094326613-DT241112_2024.EXT.0625.0943.26105_westnile_AY277251.1.coverage
+DS10520240625094326613-DT241112_2024.EXT.0625.0943.26105_westnile_AY765264.1.coverage
+DS10520240625094326613-DT241112_2024.EXT.0625.0943.26105_westnile_FJ483548.1.coverage
+DS10520240625094326613-DT241112_2024.EXT.0625.0943.26105_westnile_GQ851605.1.coverage
+DS10520240625094326613-DT241112_2024.EXT.0625.0943.26105_westnile_GU047875.1.coverage
+DS10520240625094326613-DT241112_2024.EXT.0625.0943.26105_westnile_HQ537483.1.coverage
+DS10520240625094326613-DT241112_2024.EXT.0625.0943.26105_westnile_KJ831223.1.coverage
+DS10520240625094326613-DT241112_2024.EXT.0625.0943.26105_westnile_KY703855.1.coverage
+DS10520240625094326613-DT241112_2024.EXT.0625.0943.26105_westnile_KY703856.1.coverage
+DS10520240625094326613-DT241112_2024.EXT.0625.0943.26105_westnile_lineage.csv
+DS10520240625094326613-DT241112_2024.EXT.0625.0943.26105_westnile_lineage.log
+DS10520240625094326613-DT241112_2024.EXT.0625.0943.26105_westnile_lineage_summary.csv
+```
 
 #### Use a template
 Start by copying a Nextflow file (`step*.nf`) from an existing step within the same class (e.g., `1PP`, `2AS`, etc.) if possible, or take one with similar input requirements.
